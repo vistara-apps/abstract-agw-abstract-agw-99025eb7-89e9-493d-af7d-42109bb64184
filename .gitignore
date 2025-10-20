@@ -31,3 +31,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Environment variables (contains private keys)
+.env
+
+# Build artifacts
+cache/
+zkout/
+out/
+artifacts/
+
+# Deployment info
+deployments/*.json

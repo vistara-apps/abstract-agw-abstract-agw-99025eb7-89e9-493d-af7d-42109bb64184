@@ -6,28 +6,58 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "test:coverage": "npx hardhat coverage",
+    "deploy:testnet": "npx hardhat run scripts/deploy.js --network abstractTestnet",
+    "deploy:mainnet": "npx hardhat run scripts/deploy.js --network abstractMainnet",
+    "deploy:v2:testnet": "npx hardhat run scripts/deploy-v2-mainnet.js --network abstractTestnet",
+    "deploy:v2:mainnet": "npx hardhat run scripts/deploy-v2-mainnet.js --network abstractMainnet",
+    "interact:testnet": "npx hardhat run scripts/interact.js --network abstractTestnet",
+    "interact:mainnet": "npx hardhat run scripts/interact.js --network abstractMainnet"
   },
   "dependencies": {
+    "@abstract-foundation/agw-client": "latest",
+    "@abstract-foundation/agw-react": "latest",
+    "@heroicons/react": "^2.1.5",
+    "@nomicfoundation/hardhat-ethers": "^4.0.2",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@tanstack/react-query": "^5.56.0",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "hardhat": "^3.0.7",
     "next": "^15.3.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "@abstract-foundation/agw-react": "latest",
-    "@abstract-foundation/agw-client": "latest",
-    "wagmi": "^2.12.0",
     "viem": "^2.21.0",
-    "@tanstack/react-query": "^5.56.0",
-    "@heroicons/react": "^2.1.5"
+    "wagmi": "^2.12.0"
   },
   "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "typescript": "^5.6.0",
-    "tailwindcss": "^3.4.1",
-    "postcss": "^8.4.0",
     "autoprefixer": "^10.4.0",
+    "chai": "^6.2.0",
     "eslint": "^9.0.0",
-    "eslint-config-next": "^15.3.3"
-  }
+    "eslint-config-next": "^15.3.3",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5.6.0"
+  },
+  "description": "Automated Yield Optimization for ETH and PENGU on AboreanFi.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vistara-apps/abstract-agw-abstract-agw-99025eb7-89e9-493d-af7d-42109bb64184.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vistara-apps/abstract-agw-abstract-agw-99025eb7-89e9-493d-af7d-42109bb64184/issues"
+  },
+  "homepage": "https://github.com/vistara-apps/abstract-agw-abstract-agw-99025eb7-89e9-493d-af7d-42109bb64184#readme"
 }
